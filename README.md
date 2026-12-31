@@ -4,6 +4,10 @@ A final-year-project web app that translates text between 45+ languages
 using a free, open-source pretrained model, with automatic source-language
 detection and a saved history of past translations.
 
+By [Misbah Al Mamun](https://misbahsec.github.io/projects.html)
+
+![Translating an English sentence into Bangla with automatic language detection](https://misbahsec.github.io/images/multilingual-translator-demo.jpg)
+
 ## Stack
 
 - **Model**: [facebook/nllb-200-distilled-600M](https://huggingface.co/facebook/nllb-200-distilled-600M)
